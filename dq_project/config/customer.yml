@@ -1,0 +1,12 @@
+table_name: custome
+
+source_table: bronze_customer
+target_table: silver_customer
+
+mapping_path: /Volumes/test/default/metadata/mapping_customer.csv
+
+validations:
+  - count
+  - transformation
+  - not_null
+  - pk
