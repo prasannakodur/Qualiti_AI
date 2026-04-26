@@ -1,4 +1,4 @@
-table_name: custome
+table_name: customer
 
 source_table: bronze_customer
 target_table: silver_customer
